@@ -1,0 +1,1 @@
+export { default } from "file:///C:/MySource/vue/nuxt-db/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
